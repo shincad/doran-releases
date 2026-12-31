@@ -64,3 +64,7 @@ Every AI works by copy and paste with nothing connected. Automatic connections r
 ## License
 
 Free to download and use. The source code is not public, and redistribution terms have not been decided yet. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for bundled components. Please report problems in [Issues](https://github.com/shincad/doran-releases/issues).
+
+## Developer
+
+written by jwshin · [github.com/shincad](https://github.com/shincad)

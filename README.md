@@ -71,3 +71,7 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 ## 사용 조건
 
 무료로 내려받아 쓸 수 있습니다. 소스는 공개하지 않으며, 다시 배포하는 조건은 아직 정하지 않았습니다. 함께 넣은 것의 사용 조건은 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)에 있습니다. 문제나 바라는 점은 [이슈](https://github.com/shincad/doran-releases/issues)에 적어 주세요.
+
+## 만든 사람
+
+written by jwshin · [github.com/shincad](https://github.com/shincad)
