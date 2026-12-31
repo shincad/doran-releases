@@ -1,0 +1,6 @@
+{
+  "serial": 1,
+  "minApp": "0.2.0",
+  "codex": { "version": "0.180.0", "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-win32-x64.tgz", "sha256": "a268036769577a16341c3adfa83671ad659d18e955f8293ef803ef8ada7774ed" },
+  "opencode": { "version": "2.7.0", "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-windows-x64-baseline.zip", "sha256": "1f908035437f885563af1c1613b9f23d6bb88b10ce758acf3b1bc6666700b469" }
+}
