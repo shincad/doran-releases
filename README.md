@@ -2,13 +2,13 @@
 
 **여러 AI에게 물었다면, 이제 결론을 내세요.**
 
-[English](README.en.md) · [소개 페이지](https://shincad.github.io/doran-releases/) · [사용법](https://shincad.github.io/doran-releases/manual/ko.html) · [바뀐 점](CHANGELOG.md)
+[English](README.en.md) · [소개 페이지](https://shincad.github.io/pokjak/) · [사용법](https://shincad.github.io/pokjak/manual/ko.html) · [바뀐 점](CHANGELOG.md)
 
 뽁짝은 같은 질문을 ChatGPT, Claude, Gemini, DeepSeek, Muse에게 한 번에 묻고, **의견이 갈린 곳만** 골라 보여 주는 Windows 앱입니다. 갈린 곳을 정하면 문서 하나로 완성합니다.
 
-### [뽁짝 설치 파일 내려받기](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe)
+### [뽁짝 설치 파일 내려받기](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Setup.exe)
 
-Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치하지 않는 압축 파일](https://github.com/shincad/doran-releases/releases/latest/download/Doran-win-x64.zip)
+Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치하지 않는 압축 파일](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-win-x64.zip)
 
 ![질문하고, 갈린 곳을 정하고, 문서를 받는 모습](img/demo-ko.gif)
 
@@ -30,11 +30,11 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 
 ## 시작하기
 
-1. [Pokjak-Setup.exe](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe)를 받아 설치합니다.
+1. [Pokjak-Setup.exe](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Setup.exe)를 받아 설치합니다.
 2. 첫 화면의 **DeepSeek와 Muse 연결하기**를 누릅니다. 가입과 로그인이 필요 없습니다.
 3. **예시 질문 넣기**를 눌러 바로 해 봅니다.
 
-아직 서명하지 않은 프로그램이라 Windows가 "PC 보호" 창을 띄울 수 있습니다. 이 저장소에서 받은 파일이 맞을 때만 "추가 정보"와 "실행"을 누르세요. 파일 값(SHA-256)은 [배포 페이지](https://github.com/shincad/doran-releases/releases/latest)에 있습니다. 시험은 Windows 11에서 했습니다.
+아직 서명하지 않은 프로그램이라 Windows가 "PC 보호" 창을 띄울 수 있습니다. 이 저장소에서 받은 파일이 맞을 때만 "추가 정보"와 "실행"을 누르세요. 파일 값(SHA-256)은 [배포 페이지](https://github.com/shincad/pokjak/releases/latest)에 있습니다. 시험은 Windows 11에서 했습니다.
 
 ## AI별 연결
 
@@ -70,7 +70,7 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 
 ## 사용 조건
 
-무료로 내려받아 쓸 수 있습니다. 소스는 공개하지 않으며, 다시 배포하는 조건은 아직 정하지 않았습니다. 함께 넣은 것의 사용 조건은 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)에 있습니다. 문제나 바라는 점은 [이슈](https://github.com/shincad/doran-releases/issues)에 적어 주세요.
+무료로 내려받아 쓸 수 있습니다. 소스는 공개하지 않으며, 다시 배포하는 조건은 아직 정하지 않았습니다. 함께 넣은 것의 사용 조건은 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)에 있습니다. 문제나 바라는 점은 [이슈](https://github.com/shincad/pokjak/issues)에 적어 주세요.
 
 ## 만든 사람
 

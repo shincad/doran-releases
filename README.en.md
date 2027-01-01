@@ -2,13 +2,13 @@
 
 **You asked several AIs. Now reach a conclusion.**
 
-[한국어](README.md) · [Website](https://shincad.github.io/doran-releases/en.html) · [Manual](https://shincad.github.io/doran-releases/manual/en.html) · [Changelog (Korean)](CHANGELOG.md)
+[한국어](README.md) · [Website](https://shincad.github.io/pokjak/en.html) · [Manual](https://shincad.github.io/pokjak/manual/en.html) · [Changelog (Korean)](CHANGELOG.md)
 
 Pokjak is a Windows app that sends one question to ChatGPT, Claude, Gemini, DeepSeek and Muse, shows **only the points where they disagree**, and turns your decisions into a single document.
 
-### [Download the installer](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe)
+### [Download the installer](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Setup.exe)
 
-64-bit Windows 10 and 11 · Free · No administrator rights · [Zip without installation](https://github.com/shincad/doran-releases/releases/latest/download/Doran-win-x64.zip)
+64-bit Windows 10 and 11 · Free · No administrator rights · [Zip without installation](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-win-x64.zip)
 
 ![Ask, decide the differences, take the document](img/demo-en.gif)
 
@@ -26,11 +26,11 @@ The text on screen is an example, not real answers from these AIs.
 
 ## Getting started
 
-1. Download and run [Pokjak-Setup.exe](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe).
+1. Download and run [Pokjak-Setup.exe](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Setup.exe).
 2. Press **Connect DeepSeek and Muse** on the start screen. No account is needed.
 3. Press **Use an example question** and try it.
 
-The program is not signed yet, so Windows may show a warning. Continue only if you downloaded it from this repository. SHA-256 values are on the [release page](https://github.com/shincad/doran-releases/releases/latest). It has been tested on Windows 11. The interface is available in Korean, English, Japanese and Simplified Chinese.
+The program is not signed yet, so Windows may show a warning. Continue only if you downloaded it from this repository. SHA-256 values are on the [release page](https://github.com/shincad/pokjak/releases/latest). It has been tested on Windows 11. The interface is available in Korean, English, Japanese and Simplified Chinese.
 
 ## Connections
 
@@ -63,7 +63,7 @@ Every AI works by copy and paste with nothing connected. Automatic connections r
 
 ## License
 
-Free to download and use. The source code is not public, and redistribution terms have not been decided yet. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for bundled components. Please report problems in [Issues](https://github.com/shincad/doran-releases/issues).
+Free to download and use. The source code is not public, and redistribution terms have not been decided yet. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for bundled components. Please report problems in [Issues](https://github.com/shincad/pokjak/issues).
 
 ## Developer
 
