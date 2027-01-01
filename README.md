@@ -8,7 +8,7 @@
 
 ### [뽁짝 설치 파일 내려받기](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Setup.exe)
 
-Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치하지 않는 압축 파일](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-win-x64.zip)
+Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치하지 않는 압축 파일](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Windows.zip)
 
 ![질문하고, 갈린 곳을 정하고, 문서를 받는 모습](img/demo-ko.gif)
 
@@ -22,7 +22,7 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 
 **2. 갈린 곳만 정합니다.** 긴 답을 모두 읽고 견줄 필요가 없습니다. 누가 왜 그렇게 말했는지 보고 고릅니다.
 
-![의견이 갈린 쟁점](manual/img/6-issues-ko.png)
+![의견이 갈린 곳 고르기](manual/img/6-issues-ko.png)
 
 **3. 문서로 가져갑니다.** 정한 내용이 담긴 문서를 복사하거나 Word, Markdown, PDF로 저장합니다.
 
@@ -59,7 +59,7 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 ## 어떤 내용이 어디로 가나요
 
 - 질문은 고른 AI로 보냅니다. 정리와 최종본을 만들 때는 모은 답도 그 일을 맡은 AI에게 보냅니다.
-- 기록은 이 PC의 `%LOCALAPPDATA%\Doran`에만 남습니다. 뽁짝의 서버는 없고 사용 통계도 보내지 않습니다. 켤 때 새 버전이 있는지 GitHub에 묻습니다.
+- 기록은 이 PC의 `%LOCALAPPDATA%\Pokjak`에만 남습니다. 뽁짝의 서버는 없고 사용 통계도 보내지 않습니다. 켤 때 새 버전이 있는지 GitHub에 묻습니다.
 - 뽁짝은 비밀번호와 쿠키를 읽지 않습니다. 각 AI의 보관과 학습 방침은 그 회사를 따릅니다. 고객 자료나 개인정보를 쓰지 마세요.
 
 ## 알아 둘 점

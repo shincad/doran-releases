@@ -11,4 +11,4 @@
 | SQLite | SQLitePCLRaw에 든 것 | 없음 | Public Domain |
 | Noto Sans KR | | Adobe | OFL 1.1 (`NotoSansKR-LICENSE.txt`) |
 
-Codex와 OpenCode는 도란에 들어 있지 않음. 사용자가 단추를 누르면 각 회사의 공식 배포처에서 받으며 그쪽의 조건을 따름.
+Codex와 OpenCode는 뽁짝에 들어 있지 않음. 사용자가 단추를 누르면 각 회사의 공식 배포처에서 받으며 그쪽의 조건을 따름.

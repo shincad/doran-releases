@@ -8,7 +8,7 @@ Pokjak is a Windows app that sends one question to ChatGPT, Claude, Gemini, Deep
 
 ### [Download the installer](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Setup.exe)
 
-64-bit Windows 10 and 11 · Free · No administrator rights · [Zip without installation](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-win-x64.zip)
+64-bit Windows 10 and 11 · Free · No administrator rights · [Zip without installation](https://github.com/shincad/pokjak/releases/latest/download/Pokjak-Windows.zip)
 
 ![Ask, decide the differences, take the document](img/demo-en.gif)
 
@@ -52,7 +52,7 @@ Every AI works by copy and paste with nothing connected. Automatic connections r
 ## Where your text goes
 
 - Your question goes to the AIs you choose. The collected answers also go to the AI that organizes them and writes the final document.
-- History stays in `%LOCALAPPDATA%\Doran` on your PC. Pokjak has no server and sends no usage statistics. It asks GitHub for new versions at startup.
+- History stays in `%LOCALAPPDATA%\Pokjak` on your PC. Pokjak has no server and sends no usage statistics. It asks GitHub for new versions at startup.
 - Pokjak does not read passwords or cookies. Each company's own retention and training policy applies, so do not enter personal or customer data.
 
 ## Please note
