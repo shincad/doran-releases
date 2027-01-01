@@ -1,12 +1,12 @@
-# Doran
+# Pokjak
 
 **You asked several AIs. Now reach a conclusion.**
 
 [한국어](README.md) · [Website](https://shincad.github.io/doran-releases/en.html) · [Manual](https://shincad.github.io/doran-releases/manual/en.html) · [Changelog (Korean)](CHANGELOG.md)
 
-Doran is a Windows app that sends one question to ChatGPT, Claude, Gemini, DeepSeek and Muse, shows **only the points where they disagree**, and turns your decisions into a single document.
+Pokjak is a Windows app that sends one question to ChatGPT, Claude, Gemini, DeepSeek and Muse, shows **only the points where they disagree**, and turns your decisions into a single document.
 
-### [Download the installer](https://github.com/shincad/doran-releases/releases/latest/download/Doran-Setup.exe)
+### [Download the installer](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe)
 
 64-bit Windows 10 and 11 · Free · No administrator rights · [Zip without installation](https://github.com/shincad/doran-releases/releases/latest/download/Doran-win-x64.zip)
 
@@ -26,7 +26,7 @@ The text on screen is an example, not real answers from these AIs.
 
 ## Getting started
 
-1. Download and run [Doran-Setup.exe](https://github.com/shincad/doran-releases/releases/latest/download/Doran-Setup.exe).
+1. Download and run [Pokjak-Setup.exe](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe).
 2. Press **Connect DeepSeek and Muse** on the start screen. No account is needed.
 3. Press **Use an example question** and try it.
 
@@ -46,14 +46,14 @@ Every AI works by copy and paste with nothing connected. Automatic connections r
 
 ## Updates
 
-- **Doran** shows a button when a new version is available. Nothing changes until you press it, and a failed update is rolled back.
-- **Connection programs** that Doran downloaded (Codex, OpenCode) are updated automatically at startup once a new version has been tested, about 100 to 200 MB each time. They come from the official sources and are rejected if the checksum differs.
+- **Pokjak** shows a button when a new version is available. Nothing changes until you press it, and a failed update is rolled back.
+- **Connection programs** that Pokjak downloaded (Codex, OpenCode) are updated automatically at startup once a new version has been tested, about 100 to 200 MB each time. They come from the official sources and are rejected if the checksum differs.
 
 ## Where your text goes
 
 - Your question goes to the AIs you choose. The collected answers also go to the AI that organizes them and writes the final document.
-- History stays in `%LOCALAPPDATA%\Doran` on your PC. Doran has no server and sends no usage statistics. It asks GitHub for new versions at startup.
-- Doran does not read passwords or cookies. Each company's own retention and training policy applies, so do not enter personal or customer data.
+- History stays in `%LOCALAPPDATA%\Doran` on your PC. Pokjak has no server and sends no usage statistics. It asks GitHub for new versions at startup.
+- Pokjak does not read passwords or cookies. Each company's own retention and training policy applies, so do not enter personal or customer data.
 
 ## Please note
 

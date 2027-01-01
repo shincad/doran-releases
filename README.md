@@ -1,12 +1,12 @@
-# 도란
+# 뽁짝
 
 **여러 AI에게 물었다면, 이제 결론을 내세요.**
 
 [English](README.en.md) · [소개 페이지](https://shincad.github.io/doran-releases/) · [사용법](https://shincad.github.io/doran-releases/manual/ko.html) · [바뀐 점](CHANGELOG.md)
 
-도란은 같은 질문을 ChatGPT, Claude, Gemini, DeepSeek, Muse에게 한 번에 묻고, **의견이 갈린 곳만** 골라 보여 주는 Windows 앱입니다. 갈린 곳을 정하면 문서 하나로 완성합니다.
+뽁짝은 같은 질문을 ChatGPT, Claude, Gemini, DeepSeek, Muse에게 한 번에 묻고, **의견이 갈린 곳만** 골라 보여 주는 Windows 앱입니다. 갈린 곳을 정하면 문서 하나로 완성합니다.
 
-### [도란 설치 파일 내려받기](https://github.com/shincad/doran-releases/releases/latest/download/Doran-Setup.exe)
+### [뽁짝 설치 파일 내려받기](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe)
 
 Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치하지 않는 압축 파일](https://github.com/shincad/doran-releases/releases/latest/download/Doran-win-x64.zip)
 
@@ -30,7 +30,7 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 
 ## 시작하기
 
-1. [Doran-Setup.exe](https://github.com/shincad/doran-releases/releases/latest/download/Doran-Setup.exe)를 받아 설치합니다.
+1. [Pokjak-Setup.exe](https://github.com/shincad/doran-releases/releases/latest/download/Pokjak-Setup.exe)를 받아 설치합니다.
 2. 첫 화면의 **DeepSeek와 Muse 연결하기**를 누릅니다. 가입과 로그인이 필요 없습니다.
 3. **예시 질문 넣기**를 눌러 바로 해 봅니다.
 
@@ -52,15 +52,15 @@ Windows 10·11(64비트) · 무료 · 관리자 권한 필요 없음 · [설치�
 
 ## 업데이트
 
-- **도란:** 새 버전이 있으면 왼쪽 아래에 **새 버전 설치** 단추가 나옵니다. 누르기 전에는 바꾸지 않고, 실패하면 쓰던 버전으로 되돌립니다.
-- **연결 프로그램:** 도란이 받아 준 Codex와 OpenCode는 시험을 마친 새 버전이 있으면 도란을 켤 때 저절로 받습니다(한 번에 100~200MB쯤). 공식 배포처에서 받고, 적어 둔 파일 값과 다르면 쓰지 않습니다.
+- **뽁짝:** 새 버전이 있으면 왼쪽 아래에 **새 버전 설치** 단추가 나옵니다. 누르기 전에는 바꾸지 않고, 실패하면 쓰던 버전으로 되돌립니다.
+- **연결 프로그램:** 뽁짝이 받아 준 Codex와 OpenCode는 시험을 마친 새 버전이 있으면 뽁짝을 켤 때 저절로 받습니다(한 번에 100~200MB쯤). 공식 배포처에서 받고, 적어 둔 파일 값과 다르면 쓰지 않습니다.
 - 지난 주제와 연결은 그대로 남습니다.
 
 ## 어떤 내용이 어디로 가나요
 
 - 질문은 고른 AI로 보냅니다. 정리와 최종본을 만들 때는 모은 답도 그 일을 맡은 AI에게 보냅니다.
-- 기록은 이 PC의 `%LOCALAPPDATA%\Doran`에만 남습니다. 도란의 서버는 없고 사용 통계도 보내지 않습니다. 켤 때 새 버전이 있는지 GitHub에 묻습니다.
-- 도란은 비밀번호와 쿠키를 읽지 않습니다. 각 AI의 보관과 학습 방침은 그 회사를 따릅니다. 고객 자료나 개인정보를 쓰지 마세요.
+- 기록은 이 PC의 `%LOCALAPPDATA%\Doran`에만 남습니다. 뽁짝의 서버는 없고 사용 통계도 보내지 않습니다. 켤 때 새 버전이 있는지 GitHub에 묻습니다.
+- 뽁짝은 비밀번호와 쿠키를 읽지 않습니다. 각 AI의 보관과 학습 방침은 그 회사를 따릅니다. 고객 자료나 개인정보를 쓰지 마세요.
 
 ## 알아 둘 점
 
